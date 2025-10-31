@@ -1,0 +1,18 @@
+{
+  "lua.runtime.version": "Lua 5.1",
+  "lua.workspace.library": [
+    "./hook",
+    "../../fa/lua"
+  ],
+  "lua.workspace.userThirdParty": [
+    "."
+  ],
+  "lua.diagnostics.globals": [
+    "import"
+  ],
+  "Lua.diagnostics.disable": [
+    "undefined-global",
+    "lowercase-global",
+    "undefined-field"
+  ]
+}
